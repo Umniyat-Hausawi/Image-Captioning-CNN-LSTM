@@ -183,4 +183,5 @@ Different training checkpoints were evaluated, and **Epoch 5 achieved the strong
 
 ## 👩‍💻 Author
 
-**Umniyat Hausawi**
+**Umniyat Hausawi**  
+AI Engineer | Machine Learning, Deep Learning & NLP Projects
